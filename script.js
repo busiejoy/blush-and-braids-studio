@@ -24,10 +24,12 @@ bookingForm.addEventListener("submit", function (event) {event.preventDefault();
     "Natural Hair Styling": "₦4,000",
     "Kinky Twist": "₦10,000",
     "Ponytail": "₦10,000",
+    "Passion Twists": "₦18,000",
     "Stitch Braids": "₦7,000",
     "Weave-on": "₦10,000",
     "Fulani Braids":"₦10,000",
-    "Other":"₦unknown"};
+    "Hair Locs": "₦20,000",
+    "Other":"Price on request"};
 
   const message = `Hello! I'd like to book an appointment.
 
@@ -45,3 +47,36 @@ const whatsappURL =
 
 window.open(whatsappURL, "_blank");
 });
+
+// Mobile menu
+const menuToggle = document.querySelector(".menu-toggle");
+const navLinks = document.querySelector(".nav-links");
+
+function setMenu(open) {
+  navLinks.classList.toggle("open", open);
+  menuToggle.classList.toggle("open", open);
+  menuToggle.setAttribute("aria-expanded", String(open));
+}
+menuToggle.addEventListener("click", () => setMenu(!navLinks.classList.contains("open")));
+navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => setMenu(false)));
+
+// Earliest bookable date is today
+const dateInput = document.getElementById("booking-date");
+const today = new Date();
+dateInput.min = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`;
+
+// Fade-in on scroll
+if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      const el = entry.target;
+      el.classList.add("visible");
+      observer.unobserve(el);
+      setTimeout(() => el.classList.remove("reveal", "visible"), 800);
+    });
+  }, { threshold: 0.15 });
+
+  document.querySelectorAll(".section-heading, .about-content, .why-card, .gallery-item, .contact-item, #booking-form")
+    .forEach(el => { el.classList.add("reveal"); observer.observe(el); });
+}

@@ -1,17 +1,31 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Blush & Braids Studio | Book an Appointment</title>
-  <link rel="stylesheet" href="style.css"></style>
+  <meta name="description" content="Blush & Braids Studio in Abeokuta: knotless braids, cornrows, wig installation and more. Book your appointment on WhatsApp.">
+  <meta name="theme-color" content="#e75480">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Blush & Braids Studio">
+  <meta property="og:title" content="Blush & Braids Studio | Beautiful Hair. Beautiful You.">
+  <meta property="og:description" content="Braids, cornrows, wig installation and more in Abeokuta. Book your appointment in minutes.">
+  <meta property="og:url" content="https://blush-and-braids-studio.netlify.app/">
+  <meta property="og:image" content="https://blush-and-braids-studio.netlify.app/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 
 <body>
   <header>
     <nav class="navbar">
       <a href="#home" class="logo">Blush & Braids Studio</a>
+
+      <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
       
       <ul class="nav-links">
       <li><a href="#home">Home</a></li>
@@ -40,7 +54,7 @@
   </div>
 
   <div class="hero-image">
-    <img src="cornrows.png"
+    <img src="cornrows.webp"
          alt="Cornrows hairstyle">
   </div>
 </section>
@@ -126,6 +140,11 @@
       <a href="#booking" class="service-btn">Book Now</a>
     </div>
     <div class="service-card">
+      <h3>Passion Twists</h3>
+      <p class="price">₦18,000</p>
+      <a href="#booking" class="service-btn">Book Now</a>
+    </div>
+    <div class="service-card">
       <h3>Stitch Braids</h3>
       <p class="price">₦7,000</p>
       <a href="#booking" class="service-btn">Book Now</a>
@@ -140,6 +159,11 @@
       <p class="price">₦10,000</p>
       <a href="#booking" class="service-btn">Book Now</a>
     </div>
+    <div class="service-card">
+      <h3>Hair Locs</h3>
+      <p class="price">₦20,000</p>
+      <a href="#booking" class="service-btn">Book Now</a>
+    </div>
   </div>
 </section>
 
@@ -151,37 +175,40 @@
   </div>
   <div class="gallery-container">
     <div class="gallery-item">
-      <img src="knotless-braids.png" alt="Knotless Braids hairstyle">
+      <img loading="lazy" decoding="async" src="knotless-braids.webp" alt="Knotless Braids hairstyle">
     </div>
     <div class="gallery-item">
-      <img src="cornrows.png" alt="Cornrows">
+      <img loading="lazy" decoding="async" src="passion-twists.webp" alt="Cornrows">
     </div>
     <div class="gallery-item">
-         <img src="boho-braids.png" alt="Boho Braids">
+         <img loading="lazy" decoding="async" src="boho-braids.webp" alt="Boho Braids">
     </div>
     <div class="gallery-item">
-      <img src="wig-installation.png" alt="Wig Installation">
+      <img loading="lazy" decoding="async" src="wig-installation.webp" alt="Wig Installation">
     </div>
     <div class="gallery-item">
-      <img src="natural-hair-styling.png" alt="Natural Hair Styling">
+      <img loading="lazy" decoding="async" src="natural-hair-styling.webp" alt="Natural Hair Styling">
     </div>
     <div class="gallery-item">
-      <img src="kinky-twist.png" alt="Kinky Twist">
+      <img loading="lazy" decoding="async" src="kinky-twist.webp" alt="Kinky Twist">
     </div>
     <div class="gallery-item">
-      <img src="ponytail.png" alt="Ponytail">
+      <img loading="lazy" decoding="async" src="ponytail.webp" alt="Ponytail">
     </div>
     <div class="gallery-item">
-      <img src="stitch-braids.png" alt="Stitch Braids">
+      <img loading="lazy" decoding="async" src="hair-locs.webp" alt="Hair Locs">
     </div>
     <div class="gallery-item">
-      <img src="weave-on.png" alt="Weave-on">
+      <img loading="lazy" decoding="async" src="stitch-braids.webp" alt="Stitch Braids">
     </div>
     <div class="gallery-item">
-      <img src="fulani-braids.png" alt="Fulani Braids">
+      <img loading="lazy" decoding="async" src="weave-on.webp" alt="Weave-on">
     </div>
     <div class="gallery-item">
-      <img src="more-styles.png" alt="More Styles">
+      <img loading="lazy" decoding="async" src="fulani-braids.webp" alt="Fulani Braids">
+    </div>
+    <div class="gallery-item">
+      <img loading="lazy" decoding="async" src="more-styles.webp" alt="More Styles">
     </div>
   </div>
 </section>
@@ -224,10 +251,12 @@
         <option value="Natural Hair Styling">Natural Hair Styling — ₦4,000</option>
         <option value="Kinky Twist">Kinky Twist — ₦10,000</option>
         <option value="Ponytail">Ponytail — ₦10,000</option>
+        <option value="Passion Twists">Passion Twists — ₦18,000</option>
         <option value="Stitch Braids">Stitch Braids — ₦7,000</option>
         <option value="Weave-on">Weave-on — ₦10,000</option>
         <option value="Fulani Braids">Fulani Braids — ₦10,000</option>
-        <option value="Other">Other — ₦unknown</option>
+        <option value="Hair Locs">Hair Locs — ₦20,000</option>
+        <option value="Other">Other — price on request</option>
       </select>
     </div>
     <div class="form-group">
@@ -243,7 +272,7 @@
       <label for="booking-time">Preferred Time</label>
       <select id="booking-time" name="bookingTime" required>
         <option value="">Select a time</option>
-        <option value="08:00AM">08:00 AM</option>
+        <option value="08:00 AM">08:00 AM</option>
         <option value="09:00 AM">09:00 AM</option>
         <option value="10:00 AM">10:00 AM</option>
         <option value="11:00 AM">11:00 AM</option>
@@ -252,7 +281,7 @@
         <option value="02:00 PM">02:00 PM</option>
         <option value="03:00 PM">03:00 PM</option>
         <option value="04:00 PM">04:00 PM</option>
-        <option value="05:00PM">05:00 PM</option>
+        <option value="05:00 PM">05:00 PM</option>
       </select>
     </div>
     <button type="submit" class="booking-btn">
@@ -274,7 +303,7 @@
     </div>
     <div class="contact-item">
       <h3>Phone</h3>
-      <p>09021618472</p>
+      <p><a href="tel:09021618472">09021618472</a><br><a href="https://wa.me/2349021618472" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
     </div>
     <div class="contact-item">
       <h3>Opening Hours</h3>
@@ -288,14 +317,39 @@
     </a>
   </div>
 </section>
+<section id="policy" class="why-us">
+  <p class="section-tag">GOOD TO KNOW</p>
+  <h2>Booking &amp; Privacy Policy</h2>
+  <div class="why-us-grid">
+    <div class="why-card">
+      <h3>Booking</h3>
+      <p>Your request is only confirmed once the studio replies on WhatsApp. Please arrive on time, and message us early if you need to change your appointment.</p>
+    </div>
+    <div class="why-card">
+      <h3>Prices</h3>
+      <p>Listed prices are a guide. The final price is confirmed with you when your booking is accepted.</p>
+    </div>
+    <div class="why-card">
+      <h3>Privacy</h3>
+      <p>The details you enter are only used to arrange your appointment and are sent through WhatsApp. This website does not store them.</p>
+    </div>
+  </div>
+</section>
 </main>
+
+<a href="https://wa.me/2349021618472?text=Hello%20Blush%20%26%20Braids!%20I%20have%20a%20question." class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" width="30" height="30" fill="#ffffff" aria-hidden="true">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+  </svg>
+</a>
+</a>
 <script src="script.js"></script>
 
 <footer class="footer">
   <p class="footer-logo"><i>Blush and Braids Studio</i></p>
   <p>Beautiful Hair. Beautiful You.</p>
   <p class="footer-copy">
-    &copy; 2026 Hair Studio. All rights reserved.
+    &copy; 2026 Blush &amp; Braids Studio. All rights reserved.<br><a href="#policy">Booking &amp; Privacy Policy</a>
   </p>
 </footer>
 
